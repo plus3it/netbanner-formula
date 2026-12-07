@@ -9,13 +9,13 @@ netbanner:
     #   - 1.3.93
     #   - 2.1.161
     # 'admx_source' and 'adml_source' must be a location where the
-    # netbanner.admx and netbanner.adml files are available to the salt file
+    # NetBanner.admx and NetBanner.adml files are available to the salt file
     # system. These files are distributed with this formula, so it is expected
     # that the default path will work for most use cases.
 
     version: '2.1.161'
-    admx_source: 'salt://netbanner/netbannerfiles/netbanner.admx'
-    adml_source: 'salt://netbanner/netbannerfiles/netbanner.adml'
+    admx_source: 'salt://netbanner/netbannerfiles/NetBanner.admx'
+    adml_source: 'salt://netbanner/netbannerfiles/NetBanner.adml'
 
     # 'network_label' is associated with a group of netbanner configuration
     # settings to apply to the system.
